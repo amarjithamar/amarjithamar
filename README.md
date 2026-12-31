@@ -39,7 +39,7 @@ class Amarjith:
         return "Taking models from raw data to deployed APIs 🚀"
 ```
 
-- 🏠 Trained **YOLO models on 1000+ real-estate floorplans**, reaching **90% mAP**
+- 🏠 Internship at **Design Direct UK**: trained **YOLO** on 1000+ floorplans to assess kitchen-to-bedroom conversion feasibility (**91% mAP@50, 73% mAP@50-95**)
 - 🔬 Benchmarked **4 vision architectures** to pick the best performer
 - 🤖 Building **multi-agent GenAI apps** with RAG and vector databases
 - 🎯 Looking for an **AI/ML Engineer** role in Deep Learning / GenAI
