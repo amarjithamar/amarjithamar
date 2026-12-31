@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20Roles-9ece6a?style=for-the-badge&labelColor=1a1b27" />
+<img src="https://img.shields.io/badge/Open%20to-AI/ML%20Engineer%20Roles-9ece6a?style=for-the-badge&labelColor=1a1b27" />
 <img src="https://img.shields.io/badge/Location-Kerala%2C%20India-7aa2f7?style=for-the-badge&labelColor=1a1b27" />
 <img src="https://img.shields.io/badge/MCA-CGPA%208.6%2F10-bb9af7?style=for-the-badge&labelColor=1a1b27" />
 
