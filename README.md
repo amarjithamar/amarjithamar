@@ -32,7 +32,7 @@
 class Amarjith:
     role      = "AI/ML Engineer"
     education = "MCA, APJ Abdul Kalam Technological University (Overall CGPA: 8.6/10)"
-    focus     = ["YOLO", "RAG", "LangGraph", "FastAPI"]
+    focus = ["Deep Learning", "RAG", "LangGraph", "FastAPI", "Production AI & Deployment"]
     currently = "Shipping production-grade AI systems"
 
     def about(self):
