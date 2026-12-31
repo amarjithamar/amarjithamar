@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=S%20Amarjith&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20GenAI&descAlignY=58&descSize=18" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=S%20Amarjith&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Data%20Science%20%7C%20GenAI&descAlignY=58&descSize=18" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&height=50&lines=AI+%2F+ML+Engineer;Computer+Vision+Engineer;Building+with+YOLO+%26+RAG;Turning+Floorplans+into+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&height=50&lines=AI+%2F+ML+Engineer;Data+Scientist;Building+%26+Shipping+Production-Grade+AI+Systems" alt="Typing SVG" />
 </a>
 
 <br/>
