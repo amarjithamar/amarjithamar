@@ -30,8 +30,8 @@
 
 ```python
 class Amarjith:
-    role      = "AI/ML Engineer (Computer Vision + GenAI)"
-    education = "MCA, APJ Abdul Kalam Technological University"
+    role      = "AI/ML Engineer"
+    education = "MCA, APJ Abdul Kalam Technological University (Overall CGPA: 8.6/10)"
     focus     = ["YOLO", "RAG", "LangGraph", "FastAPI"]
     currently = "Shipping production-grade AI systems"
 
@@ -42,7 +42,7 @@ class Amarjith:
 - 🏠 Trained **YOLO models on 1000+ real-estate floorplans**, reaching **90% mAP**
 - 🔬 Benchmarked **4 vision architectures** to pick the best performer
 - 🤖 Building **multi-agent GenAI apps** with RAG and vector databases
-- 🎯 Looking for an **AI Engineer** role in computer vision / GenAI
+- 🎯 Looking for an **AI/ML Engineer** role in Deep Learning / GenAI
 
 <br/>
 
@@ -55,7 +55,7 @@ class Amarjith:
 <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7aa2f7" />
 <img src="https://img.shields.io/badge/SQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=bb9af7" />
 <img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=7dcfff" />
-<img src="https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=e0af68" />
+
 
 </details>
 
@@ -110,23 +110,6 @@ class Amarjith:
 
 <br/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=12" />
-    </td>
-    <td align="center">
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=12" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
-</div>
-
 <br/>
 
 ## 🚀 Projects
@@ -147,7 +130,7 @@ class Amarjith:
 
 <a href="https://linkedin.com/in/amarjithamar"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" /></a>
 <a href="mailto:amarjithamarr@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=c0caf5" /></a>
+<a href="https://github.com/amarjithamar"><img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=c0caf5" /></a>
 
 <br/><br/>
 
