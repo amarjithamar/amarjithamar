@@ -26,24 +26,14 @@
 
 <br/>
 
-## 👨‍💻 About
+## 🔭 About Me
 
-```python
-class Amarjith:
-    role      = "AI/ML Engineer"
-    education = "MCA, APJ Abdul Kalam Technological University (Overall CGPA: 8.6/10)"
-    focus = ["Deep Learning", "RAG", "LangGraph", "FastAPI", "Production AI & Deployment"]
-    currently = "Shipping production-grade AI systems"
-
-    def about(self):
-        return "Taking models from raw data to deployed APIs 🚀"
-```
-
-- 🏠 Internship at **Design Direct UK**: trained **YOLO** on 1000+ floorplans to assess kitchen-to-bedroom conversion feasibility (**91% mAP@50, 73% mAP@50-95**)
-- 🔬 Benchmarked **4 vision architectures** to pick the best performer
-- 🤖 Building **multi-agent GenAI apps** with RAG and vector databases
-- 🎯 Looking for an **AI/ML Engineer** role in Deep Learning / GenAI
-
+- 🎓 **Academic:** MCA graduate, APJ Abdul Kalam Technological University (Overall CGPA 8.6/10)
+- 🏠 **Experience:** AI/ML Intern  at  **Design Direct UK**.<br>Trained **YOLO** on 1000+ floorplans to assess multiple room conversion feasibility (**91% mAP@50, 73% mAP@50-95**) and Benchmarked **4 vision architectures** and selected the best performer.
+- 📄 **Research:** Published paper *"DevSecOps: Integrating Security Practices into DevOps Pipelines Using Artificial Intelligence"* in **IJRAR** ([read here](https://ijrar.org/viewfull.php?&p_id=IJRAR26A2571))
+- 🤖 **Innovation:** Building multi-agent GenAI apps with **RAG**, **LangGraph** and vector databases
+- 🚀 **Focus:** Deep Learning · RAG · LangGraph · FastAPI · Production AI & Deployment
+- 🎯 **Looking for:** AI/ML Engineer roles in Deep Learning / GenAI
 <br/>
 
 ## 🧰 Tech Stack
